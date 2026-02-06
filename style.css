@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* COMMON */
+  .center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* PAGE 1 */
+  .page-ask {
+    background: #e8b3f7;
+    width: 100vw;
+    height: 100vh;
+  }
+  
+  .card {
+    background: linear-gradient(to bottom, #f6a6ff, #fbe4ff);
+    width: 420px;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+  }
+  
+  .card img {
+    width: 90px;
+    margin-bottom: 20px;
+  }
+  
+  .card h2 {
+    margin-bottom: 30px;
+    font-weight: 500;
+  }
+  
+  .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    position: relative;
+  }
+  
+  button {
+    padding: 10px 30px;
+    border-radius: 20px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .yes{
+    margin-left: -200px;
+  }
+  .yes,
+  .no {
+    background: #ff5b5b;
+    color: white;
+  }
+  
+  .no {
+    position: absolute;
+    right: 0;
+  }
+  
+  /* PAGE 2 */
+  .page-thanks {
+    display: none;
+    background: #ffc7c7;
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .thanks-card {
+    background: linear-gradient(to bottom, #f6a6ff, #ffffff);
+    width: 450px;
+    padding: 40px;
+    border-radius:20px;
+    text-align: center;
+    z-index: 2;
+  }
+  
+  .gif-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .gif-grid img {
+    width: 100%;
+    border-radius: 15px;
+  }
+  
+  /* HEART SHOWER */
+  .heart {
+    position: absolute;
+    top: -20px;
+    font-size: 20px;
+    animation: fall linear forwards;
+  }
+  
+  @keyframes fall {
+    to {
+      transform: translateY(110vh);
+      opacity: 0;
+    }
+  }
+  
+  .page-date,
+.page-final {
+  display: none;
+  background: #e8b3f7;
+  width: 100vw;
+  height: 100vh;
+}
+
+input[type="date"] {
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  margin: 25px 0;
+}
+
+.next-btn {
+  margin-top: 20px;
+  margin-left: 0px;
+}
